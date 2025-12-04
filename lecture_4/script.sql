@@ -119,7 +119,7 @@ LIMIT 3;
 
 -- Get all students who have at least one grade below 80
 SELECT 
-    DISTINCT(ID), 
+    DISTINCT ID, 
     Student
 FROM students_grades
 WHERE Grade < 80;
