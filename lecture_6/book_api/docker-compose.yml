@@ -1,0 +1,10 @@
+services:
+  app:
+    # Build the FastAPI image from local Dockerfile
+    build: .
+    # Expose FastAPI to the host machine
+    ports:
+      - "8000:8000"
+    # Mount source code and SQLite database for persistence
+    volumes:
+      - ./app:/app
